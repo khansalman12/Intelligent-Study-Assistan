@@ -1,0 +1,11 @@
+# Simplified requirements for basic functionality
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+scikit-learn
+pandas
+nltk
+sentence-transformers
+python-dotenv
+aiofiles

@@ -34,37 +34,37 @@ An advanced AI-powered study assistant that combines RAG (Retrieval Augmented Ge
 intelligent-study-assistant/
 ├── backend/
 │   ├── app/
-│   │   ├── rag/                # RAG pipeline components
-│   │   │   ├── retriever.py    # Vector search and retrieval
-│   │   │   ├── generator.py    # LLM response generation
-│   │   │   └── embeddings.py   # Text embedding creation
-│   │   ├── vision/             # Computer vision modules
-│   │   │   ├── ocr_engine.py   # OCR and handwriting recognition
-│   │   │   ├── diagram_analyzer.py # Diagram and chart analysis
-│   │   │   └── image_processor.py  # Image preprocessing
-│   │   ├── nlp/                # NLP processing
-│   │   │   ├── summarizer.py   # Text summarization
-│   │   │   ├── qa_engine.py    # Question answering
-│   │   │   └── entity_extractor.py # Academic entity extraction
-│   │   ├── ml_models/          # Custom neural networks
-│   │   │   ├── relevance_scorer.py # Content relevance scoring
-│   │   │   └── content_classifier.py # Academic content classification
-│   │   ├── api/                # FastAPI routes
-│   │   ├── core/               # Core functionality
-│   │   └── services/           # Business logic
-│   ├── models/                 # Trained model files
+│   │   ├── rag/               
+│   │   │   ├── retriever.py   
+│   │   │   ├── generator.py  
+│   │   │   └── embeddings.py  
+│   │   ├── vision/            
+│   │   │   ├── ocr_engine.py  
+│   │   │   ├── diagram_analyzer.py 
+│   │   │   └── image_processor.py 
+│   │   ├── nlp/               
+│   │   │   ├── summarizer.py  
+│   │   │   ├── qa_engine.py    
+│   │   │   └── entity_extractor.py 
+│   │   ├── ml_models/         
+│   │   │   ├── relevance_scorer.py 
+│   │   │   └── content_classifier.py 
+│   │   ├── api/              
+│   │   ├── core/              
+│   │   └── services/        
+│   ├── models/                
 │   └── requirements.txt
 ├── data/
-│   ├── sample_documents/       # Example study materials
-│   └── vector_store/           # Persisted embeddings
-├── tests/                      # Comprehensive testing
+│   ├── sample_documents/       
+│   └── vector_store/          
+├── tests/                      
 │   ├── test_rag.py
 │   ├── test_vision.py
 │   └── test_nlp.py
-├── scripts/                    # Demo and utility scripts
-│   ├── demo_upload.py          # Demonstrate document upload
-│   ├── demo_qa.py              # Showcase Q&A capabilities
-│   └── benchmark_performance.py # Performance testing
+├── scripts/                  
+│   ├── demo_upload.py         
+│   ├── demo_qa.py              
+│   └── benchmark_performance.py 
 ├── docker-compose.yml
 ├── Dockerfile
 └── README.md
@@ -82,48 +82,4 @@ docker-compose up --build
 # Or run locally
 pip install -r backend/requirements.txt
 cd frontend && npm install && npm start
-```
-
-## 📊 Use Cases & Target Audience
-**Perfect for College Students:**
-- Study for exams using uploaded lecture notes and textbooks
-- Get instant answers from course materials
-- Convert handwritten notes to searchable digital format
-- Analyze complex diagrams and charts from STEM courses
-- Generate study guides and summaries automatically
-- Research academic papers with intelligent extraction
-
-**Real-World Applications:**
-- Educational technology platforms
-- Corporate training systems
-- Research documentation analysis
-- Legal document processing
-- Medical education tools
-
-## 🎯 Why This Project is Perfect for MLH Fellowship
-✅ **Solves Real Problems**: Every student struggles with organizing and searching study materials  
-✅ **Cutting-Edge Technology**: RAG is the latest advancement in AI  
-✅ **Multiple AI Domains**: Computer Vision + NLP + Deep Learning + Neural Networks  
-✅ **Substantial Codebase**: Complex architecture with multiple specialized modules  
-✅ **Deployable Application**: Real end-user value, not just a tutorial  
-✅ **Representative Skills**: Shows advanced Python AI/ML capabilities  
-✅ **Industry Relevant**: EdTech is a growing field with real market demand  
-✅ **No Jupyter Notebooks**: Proper application structure with APIs and services  
-
-## � Quick Demo
-```bash
-# Upload study materials
-curl -X POST "http://localhost:8000/api/v1/upload" \
-  -F "file=@lecture_notes.pdf" \
-  -F "content_type=academic"
-
-# Ask intelligent questions
-curl -X POST "http://localhost:8000/api/v1/ask" \
-  -H "Content-Type: application/json" \
-  -d '{"question": "What are the key concepts in machine learning?"}'
-
-# Get study summaries
-curl -X POST "http://localhost:8000/api/v1/summarize" \
-  -H "Content-Type: application/json" \
-  -d '{"topic": "neural networks", "length": "detailed"}'
 ```
